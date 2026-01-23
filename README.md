@@ -101,7 +101,7 @@ Reinforces familiar concepts
 
 The system uses multiple datasets with distinct roles:
 - **Emotion Detection Dataset** – maps text to emotional states
-- **Intent Dataset (DailyDialog-style)** – maps text to user intent
+- **Intent Dataset** – maps text to user intent
 - **Emotion → Action Dataset** – curated mapping of emotions and action categories
 - **Semantic Action Texts** – used for embedding-based ranking
 
