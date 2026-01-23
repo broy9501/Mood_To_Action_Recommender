@@ -4,7 +4,7 @@
 <div align="center">
 
 
-# MOOD_TO_ACTION_RECOMMENDER
+# MOOD TO ACTION RECOMMENDER
 
 <em>Transform Emotions Into Action with Intelligent Insights</em>
 
