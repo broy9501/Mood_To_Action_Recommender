@@ -24,17 +24,91 @@
 
 ## Overview
 
-This project implements a hybrid, content-based recommendation system that uses natural language processing to infer a user’s emotional state and intent from free-text input. Machine-learning models are used for emotion and intent detection, while a rule-guided recommendation engine safely maps these signals to relevant actions. Semantic sentence embeddings are then applied to rank recommendations, producing explainable and context-aware suggestions focused on wellbeing and productivity.
+This project implements a  **hybrid, AI-driven, content-based recommendation system** that uses natural language processing to infer a user’s **emotional state** and **intent from free-text input**. Machine-learning models are used for emotion and intent detection, while a rule-guided recommendation engine safely maps these signals to relevant actions. Semantic sentence embeddings are then applied to rank recommendations, producing explainable and context-aware suggestions focused on wellbeing and productivity.
 
-**Why Mood_To_Action_Recommender?**
+---
 
-The core features of this project include:
+## Key Features
+- 🧠 **Emotion Detection** using NLP models trained on labelled emotional text
+- 🎯 **Intent Classification** to identify user goals (e.g. seeking advice, planning, reflection)
+- 🔀 **Hybrid Recommendation Engine**
+  - Rule-guided filtering for safety and relevance
+  - Content-based recommendation logic
+- 🔎 **Semantic Ranking** using transformer-based sentence embeddings
+- 💬 **Explainable Recommendations** with human-readable reasons
 
-- 🧠 **🧩 Intent & Emotion Classification:** Utilizes neural networks to interpret user inputs.
-- 🎯 **🎁 Personalized Recommendations:** Analyzes emotional states to suggest tailored actions and support.
-- 📝 **🧹 Text Preprocessing:** Cleans and prepares textual data for reliable NLP analysis.
-- 🌟 **🌈 Emotion Detection:** Implements ensemble models for real-time sentiment and emotion analysis.
-- 🔄 **🔍 Intent-Emotion Mapping:** Connects user feelings with specific actions, enhancing system responsiveness.
+---
+
+## System Architecture
+User Text
+↓
+Emotion Detection Model
+↓
+Intent Classification Model
+↓
+Rule-Based Filtering (Emotion + Intent)
+↓
+Semantic Similarity Ranking (Sentence Embeddings)
+↓
+Final Recommendation + Explanation
+
+# Recommendation Approach
+
+### Recommendation Type
+- **Content-Based Recommendation System**
+- **Hybrid AI System** (ML inference + rule-guided logic)
+
+### Why Hybrid?
+- Emotion and intent are inferred using **machine learning models**
+- Recommendation decisions are constrained using **explicit rules** to ensure:
+  - Explainability
+  - Ethical safety
+  - Predictable behaviour
+
+This approach reflects how real-world systems operate in **wellbeing, education, and safety-critical domains**.
+
+---
+
+## Technologies Used
+
+- **Python**
+- **pandas**
+- **scikit-learn**
+- **Sentence-Transformers (MiniLM)**
+- **Cosine Similarity**
+- **Custom NLP Models** for emotion and intent detection
+
+---
+
+## Example Interaction
+
+**User Input**
+"I'm worried I won't do well in my exams"
+
+**System Output**
+Emotion: anxiety
+Intent: seek_advice
+
+Recommendation:
+→ Review known material
+
+Explanation:
+Reinforces familiar concepts
+
+---
+
+## Dataset Design
+
+The system uses multiple datasets with distinct roles:
+- **Emotion Detection Dataset** – maps text to emotional states
+- **Intent Dataset (DailyDialog-style)** – maps text to user intent
+- **Emotion → Action Dataset** – curated mapping of emotions and action categories
+- **Semantic Action Texts** – used for embedding-based ranking
+
+## Evaluation Strategy
+
+- Classification accuracy for emotion and intent models
+- Qualitative evaluation of recommendation relevance
 
 ---
 
